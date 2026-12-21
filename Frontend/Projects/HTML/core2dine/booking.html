@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>bookings</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
@@ -16,7 +17,9 @@
             <a href="index.html">Home</a> |
             <a href="rooms.html">Rooms</a> |
             <a href="room-comparison.html">Room-Comparison</a> | 
-            <a href="booking.html">Bookings</a> |
+            <b>
+                <a href="booking.html">Bookings</a> |
+            </b>
             <a href="restaurant.html">Restaurant</a> |
             <a href="gallery.html">Gallery</a> |
             <a href="facilities.html">Facilities</a> |
@@ -31,8 +34,8 @@
 
         <h2>Hotel Booking Form</h2>
         <p>Please provide the requirement information to complete you hotel reservation</p>
-        <form>
-            <fieldset>
+        <form class="bookingForm">
+            <fieldset id="bookingFieldset">
                 <legend><b>Guest Information</b></legend>
                 
                 <label>Full Name: </label> <br>
@@ -45,7 +48,7 @@
                 <input type="tel" placeholder="Enter 20 digit phone number" min="10"> 
             </fieldset>
             
-            <fieldset>
+            <fieldset id="bookingFieldset">
                 <legend><b>Stay Details</b></legend>
                 
                 <label>Check-in Date: </label> <br>
@@ -67,7 +70,7 @@
                 <input type="number" width="50px"> 
             </fieldset>
             
-            <fieldset>
+            <fieldset id="bookingFieldset">
                 <legend><b>Meal Preference</b></legend>
                  <br>
                 <label for="">Select you meal Preference:</label><br> <br>
@@ -76,7 +79,7 @@
                 <input type="radio" name="" id=""> Vegan
             </fieldset>
             
-            <fieldset>
+            <fieldset id="bookingFieldset">
 
                 <legend><b>Airport Pickup</b></legend>
                 <br>
@@ -86,7 +89,7 @@
                 <input type="radio" name="" id=""> Yes <input type="radio" name="" id=""> No
             </fieldset>
 
-            <fieldset>
+            <fieldset id="bookingFieldset">
                 <legend><b>Additional Information</b></legend>
                 <label for="">Special Requests:</label> <br>
                 <textarea name="" id="" style="width: 600px; height: 100px;">Enter any special requests...</textarea>
@@ -95,7 +98,7 @@
                 <input type="file" name="" id=""> <br> <br>
                 <input type="checkbox" name="" id=""> I agree to find the hotel terms and conditions.
             </fieldset>
-            <fieldset>
+            <fieldset id="bookingFieldset">
                 <legend><b>Submit Booking</b></legend>
                 <button type="submit">Submit Booking</button>
                 <button type="reset">Reset Form</button>

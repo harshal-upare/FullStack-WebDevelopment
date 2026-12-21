@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+    </style>
+    <style>
+        body{
+            margin: 0px;
+            padding: 0px;
+            background-color: #FFF7ED;
+            font-family: "Poppins";
+
+        }
+        .main-container {
+            
+            margin: 57px 104px;
+            color: #000000;
+        }
+        .header-container{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            padding-bottom: 30px;
+        }
+        h2{
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 40.28px;
+            line-height: 50.24px;
+            letter-spacing: 0px;
+            padding: 0px;
+            margin: 0px;
+        }
+        .slogan {
+            color: #6B7280;
+            font-weight: 400;
+            font-style: Regular;
+            font-size: 17.14px;
+            line-height: 28.46px;
+            letter-spacing: 0px;
+        }
+        .view-btn{
+            text-align: center;
+            color: #EA580C;
+            border: 2px solid #EA580C;
+            border-radius: 10px;    
+            padding: 13.08px 28.78px 14.39px 28.78px;
+            font-weight: 600;
+            font-style: SemiBold;
+            font-size: 17.95px;
+            letter-spacing: 0px;
+            height: min-content;
+        }
+        .card-container{
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+
+        }
+        .food-card {
+            border: 2px solid #ffffff;
+            border-radius: 12px;
+            background-color: #ffffff;
+            padding: 10px;
+        }
+        .food-info{
+            margin-top: 10px;
+        }
+        img{
+            width: 100%;
+            height: auto;
+            margin: 0px;
+            padding: 0px;
+        }
+        h3{
+            font-weight: bold;
+            font-size: 23px;
+            margin: 0px;
+        }
+        .extra-info {
+            color: #6B7280;
+            font-size: 17px;
+            margin-top: 5px;
+        }
+        .rating{
+            font-size: 17px;
+            margin-top: 10px;
+        }
+        .checked{
+            color: orange;
+        }
+        .info-cart{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+        .price-cart{
+            margin-top: 10px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+        .price{
+            font-size: 23px;
+            font-weight: 700;
+            font-style: Bold;
+            line-height: 28.26px;
+            letter-spacing: 0px;
+        }
+        .add-btn{
+            background-color: #EA580C;
+            color: white;
+            text-align: center;
+            border-radius: 8px;
+            border: 1px solid #EA580C;
+            font-size: 18px;
+            padding: 5.77px 16.17px 5.77px 16.17px;            
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="header-container">
+            <div class="heading">
+                <h2 class="main-heading">Popular Dishes</h2>
+                <div class="slogan">Discover our most loved meals, freshly prepared for you.</div>
+            </div>
+            <div class="view-btn">View All Menu</div>
+        </div>
+        <div class="card-container">
+            <div class="food-card">
+                <img src="./assets/Classic Burger.png" alt="burger-img"/>
+                <div class="food-info">
+                    <div class="info-cart">
+                        <div class="food-description">
+                            <h3>Classic Burger</h3>
+                            <div class="extra-info">Fast Food</div>
+                        </div>
+                        <div class="rating">
+                            <span class="fa fa-star checked"></span> 4.8
+                        </div>
+                    </div>
+                    <div class="price-cart">
+                        <div class="price">₹149</div>
+                        <div class="add-btn">Add +</div>
+                    </div>
+                </div>
+            </div>
+            <div class="food-card">
+                <img src="./assets/Margherita Pizza.png" alt="margherita-pizza-img"/>
+                <div class="food-info">
+                    <div class="info-cart">
+                        <div class="food-description">
+                            <h3>Margherita Pizza</h3>
+                            <div class="extra-info">Italian</div>
+                        </div>
+                        <div class="rating">
+                            <span class="fa fa-star checked"></span> 4.9
+                        </div>
+                    </div>
+                    <div class="price-cart">
+                        <div class="price">₹299</div>
+                        <div class="add-btn">Add +</div>
+                    </div>
+                </div>
+            </div>
+            <div class="food-card">
+                <img src="./assets/Creamy Pasta.png" alt="Creamy-Pasta-img"/>
+                <div class="food-info">
+                    <div class="info-cart">
+                        <div class="food-description">
+                            <h3>Creamy Pasta</h3>
+                            <div class="extra-info">Italian</div>
+                        </div>
+                        <div class="rating">
+                            <span class="fa fa-star checked"></span> 4.7
+                        </div>
+                    </div>
+                    <div class="price-cart">
+                        <div class="price">₹249</div>
+                        <div class="add-btn">Add +</div>
+                    </div>
+                </div>
+            </div>
+            <div class="food-card">
+                <img src="./assets/Healthy Salad.png" alt="Healthy-Salad-img"/>
+                <div class="food-info">
+                    <div class="info-cart">
+                        <div class="food-description">
+                            <h3>Healthy Salad</h3>
+                            <div class="extra-info">Healthy Food</div>
+                        </div>
+                        <div class="rating">
+                            <span class="fa fa-star checked"></span> 4.6
+                        </div>
+                    </div>
+                    <div class="price-cart">
+                        <div class="price">₹199</div>
+                        <div class="add-btn">Add +</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

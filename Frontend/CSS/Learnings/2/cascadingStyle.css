@@ -1,0 +1,21 @@
+p {
+    color: blue;
+}
+ 
+p {
+    color: red;
+}
+
+div > h1,p {
+
+    color: purple;
+}
+
+.text {
+    color: green;
+}
+
+#message {
+
+    color: red;
+}

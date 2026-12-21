@@ -1,0 +1,21 @@
+* {
+    background-color:aliceblue;
+}
+a {
+    color:darkred;
+
+}
+h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.bookingForm {
+
+    background-color: whitesmoke;
+}
+#bookingFieldset {
+    background-color: whitesmoke;
+}
+#tableId {
+
+    background-color: cadetblue;
+}
