@@ -48,6 +48,8 @@ public class Practical3 {
     
     public static void main(String[] args) {
         
+        boolean a = 25 >= 10;
+        System.out.println(a);
         ATM obj = new ATM();
         Scanner sc = new Scanner(System.in);
 

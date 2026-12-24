@@ -31,6 +31,7 @@ let player3 = {
 console.log(player1 == player2);
 console.log(player1 == player3);
 
+/*Code3 */
 let str1 = "Kanha";
 let str2 = "Kanha";
 str2 = "Rahul";
