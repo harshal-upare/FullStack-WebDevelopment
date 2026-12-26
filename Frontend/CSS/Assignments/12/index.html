@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        body {
+            background-color : black;
+        }
+        .main-container {
+            text-align: center;
+        }
+        img {
+            
+            width: 300px;
+            height: 300px;
+        }
+        .x-tree{
+            width: max-content;
+            margin-left: 26.5%;
+            position: relative;
+        }
+        .tree {
+            
+            padding-top: 800px;
+            width: 2900px;
+            height: 3200px;
+        }
+        .gift {
+            
+            position: absolute;
+            width: 600px;
+            height: 700px;
+        }
+        .gift1{
+            top: 3800px;
+            left: -760px;
+            animation: gift1 4s linear forwards;
+        } 
+        .gift2 {
+            top: 3400px;
+            left: -120px;
+            animation: gift2 3s linear forwards;
+            
+        }
+        .gift3 {
+            top: 3550px;
+            left: 2350px;
+            animation: gift3 3s linear forwards;
+            
+        }
+        .gift4 {
+            top: 3150px;
+            left: 2880px;
+            animation: gift4 4s linear forwards;
+            
+        }
+        .star{
+            width: max-content;
+            margin-left: 47.5%;
+            position:absolute;
+            animation: verticalMove 3s linear forwards;
+            
+        }
+        @keyframes verticalMove {
+
+            from {
+                transform : translateY(0px);
+            }
+            to {
+                transform : translateY(500px);
+            }
+        }
+        @keyframes gift1 {
+
+            from {
+                transform: translateX(-800px);
+            }
+            to {
+                transform: translateX(0px);
+            }
+        }
+        @keyframes gift2 {
+            from {
+
+                transform: translateX(-1500px);
+            }
+            to {
+                transform: translateX(0px);
+            }
+        }
+        @keyframes gift3 {
+            from { 
+                transform: translateX(1200px);
+            }
+            to {
+                transform: translateX(0px);
+            }
+        }
+        @keyframes gift4 {
+            from { 
+                transform: translateX(1200px);
+            }
+            to {
+                transform: translateX(0px);
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    
+    <div class="main-container">
+        <div class="star">
+            <img src="assets/star 1.png" alt="star">
+        </div>
+        
+        
+        <div class="x-tree">
+            <img src="./assets/image 3.png" alt="gift" class="gift1 gift">
+            <img src="./assets/image 4.png" alt="gift" class="gift2 gift">
+            <img src="assets/xmas 1.png" alt="tree" class="tree">
+            <img src="./assets/pinkgift 1.png" alt="gift" class="gift3 gift">
+            <img src="./assets/Ornate Golden Gift Box with Satin Bow 1.png" alt="gift" class="gift4 gift">
+        </div>
+
+        
+    </div>
+</body>
+</html>

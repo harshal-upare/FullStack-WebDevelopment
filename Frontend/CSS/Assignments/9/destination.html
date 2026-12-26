@@ -4,15 +4,254 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+     <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+    </style>
+    <style>
+        body {
+            margin : 0px;
+            padding: 0px;
+            background-color: #EFF6FF;
+            position: relative;
+        }
+        .main-container {
 
+            margin: 53.33px;
+            display: flex;
+            flex-direction: row;
+            gap: 40px;
+            background-color: #EFF6FF;
+            font-family: "Poppins",sans-serif;
+            flex-wrap: nowrap ;
+        }
+        .left-header {
+            padding-top: 135.75px;
+            padding-bottom: 48px;
+        }
+        .box1 {
+            padding-bottom: 24px;
+            width: max-content;
+        }
+        .box1-inner {
+            
+            background-color: #DBEAFE;
+            border-radius: 1332px;
+            padding: 8.5px 18.67px;
+            gap: 8px;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 16px;
+            line-height: 100%;
+            letter-spacing: 0.96px;
+            text-transform: uppercase;
+            color: #0052FF;
+        }
+        .location-svg-header {
+
+            position: relative;
+            width: 10px;
+        }
+        .background-svg-header {
+
+            width: 10px;
+        }
+        
+        .location-svg-header-part2 {
+            position: absolute;
+            left: 2px;
+            top: 7px;
+            
+        }
+        h2 {
+
+            width: min-content;
+            top:-0.87px;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 50.67px;
+            line-height: 58.25px;
+            letter-spacing: -1.01px;
+            color:  #0F172A;
+            margin: 0px;
+            padding-bottom: 21.17px;
+        }
+        .header-info {
+
+            width: 409px;
+            padding-right: 34.79px;
+            padding-bottom: 34.67px;
+            font-weight: 400;
+            font-style: Regular;
+            font-size: 20px;
+            line-height: 32px;
+            letter-spacing: 0px;
+            color: #475569;
+        }
+        .explore-btn {
+            width: max-content;
+            padding: 17.33px 29.33px 18.67px 29.33px;
+            gap: 10.67px;
+            background-color: #0052FF;
+            font-weight: 600;
+            font-style: SemiBold;
+            font-size: 18.67px;
+            line-height: 100%;
+            letter-spacing: 0px;
+            color: #FFFFFF;
+            border-radius: 13.33px;
+        }
+        .img-plane {
+            padding-top: 37.33px;
+        }
+        .cards-container {
+            
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 30px;
+        }
+        
+        .card-item {
+            
+            background-color: #FFFFFF;
+            border-radius: 21.33px;
+        }
+        img {
+            
+            border-top-left-radius: 21.33px;
+            border-top-right-radius: 21.33px;
+        }
+        .information {
+            
+            padding : 21.33px;
+        }
+        .name-rating {
+            
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            color: #0F172A;
+            padding-top: 0px;
+            margin-top: 0px;
+        }
+        .name {
+            
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 22.67px;
+            line-height: 29.47px;
+            letter-spacing: 0px;
+        }
+        .rating {
+            
+            font-weight: 600;
+            font-style: SemiBold;
+            font-size: 18px;
+            line-height: 100%;
+            letter-spacing: 0px;
+            padding-top: 4.17px;
+            padding-bottom: 4.17px;
+        }
+        .location {
+            
+            padding-top: 5.33px;
+        }
+        
+        span {
+            
+            font-weight: 400;
+            font-style: Regular;
+            font-size: 17.33px;
+            line-height: 100%;
+            letter-spacing: 0px;
+            color: #64748B;
+            padding-bottom: 1.33px;
+        }   
+        .location-svg {
+            
+            position: relative;
+            width: 10px;
+        }
+        .background-svg {
+            
+            width: 10px;
+        }
+        
+        .location-svg-part2 {
+            
+            position: absolute;
+            top : 8.25px;
+            left: 3px;
+        }
+        .price-details {
+            
+            padding-top: 22.33px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+        .price {
+            
+            padding-top: 13.33px;
+            padding-right: 0.01px;
+            padding-left: 0px;
+            margin: 0px;
+        }
+        .price-label {
+            
+            color: #64748B;
+            font-weight: 500;
+            font-style: Medium;
+            font-size: 16px;
+            line-height: 100%;
+            letter-spacing: 0px;
+            top: 5.33px;
+        }
+        .actual-price {
+            top: 1.33px;
+            left: 43.89px;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 20px;
+            line-height: 100%;
+            letter-spacing: 0px;
+            color: #0F172A;
+        }
+        .book-btn {
+            
+            border: 2.33px solid #0052FF;
+            color: #0052FF;
+            padding: 8px 18.67px 9.33px 18.67px;
+            font-weight: 600;
+            font-style: SemiBold;
+            font-size: 16.67px;
+            line-height: 100%;
+            letter-spacing: 0px;
+            border-radius: 12px;
+        }
+        .img-mountains {
+        
+            position: absolute;
+            margin: 0px 53.33px 53.33px 53.33px;
+            top: 630.33px;
+        }
+        </style>
 </head>
 <body>
     
     <div class="main-container">
         <div class="left-header">
-            <div class="box1"><svg width="6" height="6" viewBox="0 0 6 6" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M0.855469 2.60547C0.855469 3.57132 1.63962 4.35547 2.60547 4.35547C3.57132 4.35547 4.35547 3.57132 4.35547 2.60547C4.35547 1.63962 3.57132 0.855469 2.60547 0.855469C1.63962 0.855469 0.855469 1.63962 0.855469 2.60547Z" stroke-width="1.71111" stroke-linecap="round" stroke-linejoin="round" stroke="#0052FF"/>
-                </svg> EXPLORE THE WORLD
+            <div class="box1">
+                <div class="box1-inner">
+                    <span class="location-svg-header">           
+                        <svg width="13" height="15" viewBox="0 0 13 15" fill="none" xmlns="http://www.w3.org/2000/svg" class="background-svg-header">
+                        <path d="M11.3555 6.02734C11.3555 10.1107 6.10547 13.6107 6.10547 13.6107C6.10547 13.6107 0.855469 10.1107 0.855469 6.02734C0.855469 3.12979 3.20792 0.777344 6.10547 0.777344C9.00302 0.777344 11.3555 3.12979 11.3555 6.02734Z" stroke-width="1.71111" stroke-linecap="round" stroke-linejoin="round" stroke="#0052FF"/>
+                        </svg>
+                        <svg width="6" height="6" viewBox="0 0 6 6" fill="none" xmlns="http://www.w3.org/2000/svg" class="location-svg-header-part2">
+                        <path d="M0.855469 2.60547C0.855469 3.57132 1.63962 4.35547 2.60547 4.35547C3.57132 4.35547 4.35547 3.57132 4.35547 2.60547C4.35547 1.63962 3.57132 0.855469 2.60547 0.855469C1.63962 0.855469 0.855469 1.63962 0.855469 2.60547Z" stroke-width="1.71111" stroke-linecap="round" stroke-linejoin="round" stroke="#0052FF"/>
+                        </svg>
+
+                    </span> EXPLORE THE WORLD
+                </div>
             </div>
             <h2>Popular Destinations</h2>
             <div class="header-info">Discover breathtaking places around the world and plan your next adventure.</div>
@@ -36,9 +275,15 @@
                         </div>
                     </div>
                     <div class="location">
-                        <svg width="5" height="5" viewBox="0 0 5 5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <span class="location-svg">
+                            <svg width="12" height="14" viewBox="0 0 12 14" fill="none" xmlns="http://www.w3.org/2000/svg" class="background-svg">
+                            <path d="M10.875 5.8125C10.875 9.75 5.8125 13.125 5.8125 13.125C5.8125 13.125 0.75 9.75 0.75 5.8125C0.75 3.01843 3.01843 0.75 5.8125 0.75C8.60657 0.75 10.875 3.01843 10.875 5.8125Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#64748B"/>
+                        </svg> 
+                        <svg width="5" height="5" viewBox="0 0 5 5" fill="none" xmlns="http://www.w3.org/2000/svg" class="location-svg-part2">
                         <path d="M0.75 2.4375C0.75 3.36886 1.50614 4.125 2.4375 4.125C3.36886 4.125 4.125 3.36886 4.125 2.4375C4.125 1.50614 3.36886 0.75 2.4375 0.75C1.50614 0.75 0.75 1.50614 0.75 2.4375Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#64748B"/>
-                        </svg> Greece
+                        </svg>
+                        </span>
+                        <span>Greece</span>
                     </div>
                     <div class="price-details">
                         <div class="price">
@@ -49,10 +294,160 @@
                     </div>
                 </div>
             </div>
+            <div class="card-item">
+                <img src="assets/Switzerland, Europe.png" alt="location-img">
+                <div class="information">
+                    <div class="name-rating">
+                        <div class="name">Switzerland</div>
+                        <div class="rating"><svg width="13" height="12" viewBox="0 0 13 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5.54968 0.518062C5.77468 -0.172688 6.75193 -0.172688 6.97618 0.518062L7.94068 3.48581C8.04125 3.79426 8.32875 4.00307 8.65318 4.00331H11.7747C12.5014 4.00331 12.8029 4.93331 12.2157 5.36081L9.69043 7.19606C9.42737 7.3869 9.31715 7.72543 9.41743 8.03456L10.3819 11.0023C10.6069 11.6931 9.81568 12.2683 9.22693 11.8408L6.70168 10.0056C6.43874 9.81442 6.08261 9.81442 5.81968 10.0056L3.29443 11.8408C2.70643 12.2683 1.91593 11.6931 2.14018 11.0023L3.10393 8.03456C3.2042 7.72543 3.09398 7.3869 2.83093 7.19606L0.310176 5.36081C-0.277074 4.93331 0.0251759 4.00331 0.751176 4.00331H3.87268C4.19711 4.00307 4.4846 3.79426 4.58518 3.48581L5.54968 0.518062Z" fill="#FFB800"/>
+                            </svg> 4.8
+                        </div>
+                    </div>
+                    <div class="location">
+                        <span class="location-svg">
+                            <svg width="12" height="14" viewBox="0 0 12 14" fill="none" xmlns="http://www.w3.org/2000/svg" class="background-svg">
+                            <path d="M10.875 5.8125C10.875 9.75 5.8125 13.125 5.8125 13.125C5.8125 13.125 0.75 9.75 0.75 5.8125C0.75 3.01843 3.01843 0.75 5.8125 0.75C8.60657 0.75 10.875 3.01843 10.875 5.8125Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#64748B"/>
+                        </svg> 
+                        <svg width="5" height="5" viewBox="0 0 5 5" fill="none" xmlns="http://www.w3.org/2000/svg" class="location-svg-part2">
+                        <path d="M0.75 2.4375C0.75 3.36886 1.50614 4.125 2.4375 4.125C3.36886 4.125 4.125 3.36886 4.125 2.4375C4.125 1.50614 3.36886 0.75 2.4375 0.75C1.50614 0.75 0.75 1.50614 0.75 2.4375Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#64748B"/>
+                        </svg>
+                        </span>
+                        <span>Europe</span>
+                    </div>
+                    <div class="price-details">
+                        <div class="price">
+                            <span class="price-label">From</span>
+                            <span class="actual-price"> ₹1,89,999</span>
+                        </div>
+                        <div class="book-btn">Book Now</div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-item">
+                <img src="assets/Bali, Indonesia (1).png" alt="location-img">
+                <div class="information">
+                    <div class="name-rating">
+                        <div class="name">Santorini</div>
+                        <div class="rating"><svg width="13" height="12" viewBox="0 0 13 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5.54968 0.518062C5.77468 -0.172688 6.75193 -0.172688 6.97618 0.518062L7.94068 3.48581C8.04125 3.79426 8.32875 4.00307 8.65318 4.00331H11.7747C12.5014 4.00331 12.8029 4.93331 12.2157 5.36081L9.69043 7.19606C9.42737 7.3869 9.31715 7.72543 9.41743 8.03456L10.3819 11.0023C10.6069 11.6931 9.81568 12.2683 9.22693 11.8408L6.70168 10.0056C6.43874 9.81442 6.08261 9.81442 5.81968 10.0056L3.29443 11.8408C2.70643 12.2683 1.91593 11.6931 2.14018 11.0023L3.10393 8.03456C3.2042 7.72543 3.09398 7.3869 2.83093 7.19606L0.310176 5.36081C-0.277074 4.93331 0.0251759 4.00331 0.751176 4.00331H3.87268C4.19711 4.00307 4.4846 3.79426 4.58518 3.48581L5.54968 0.518062Z" fill="#FFB800"/>
+                            </svg> 4.7
+                        </div>
+                    </div>
+                    <div class="location">
+                        <span class="location-svg">
+                            <svg width="12" height="14" viewBox="0 0 12 14" fill="none" xmlns="http://www.w3.org/2000/svg" class="background-svg">
+                            <path d="M10.875 5.8125C10.875 9.75 5.8125 13.125 5.8125 13.125C5.8125 13.125 0.75 9.75 0.75 5.8125C0.75 3.01843 3.01843 0.75 5.8125 0.75C8.60657 0.75 10.875 3.01843 10.875 5.8125Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#64748B"/>
+                        </svg> 
+                        <svg width="5" height="5" viewBox="0 0 5 5" fill="none" xmlns="http://www.w3.org/2000/svg" class="location-svg-part2">
+                        <path d="M0.75 2.4375C0.75 3.36886 1.50614 4.125 2.4375 4.125C3.36886 4.125 4.125 3.36886 4.125 2.4375C4.125 1.50614 3.36886 0.75 2.4375 0.75C1.50614 0.75 0.75 1.50614 0.75 2.4375Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#64748B"/>
+                        </svg>
+                        </span>
+                        <span>Indonesia</span>
+                    </div>
+                    <div class="price-details">
+                        <div class="price">
+                            <span class="price-label">From</span>
+                            <span class="actual-price"> ₹74,999</span>
+                        </div>
+                        <div class="book-btn">Book Now</div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-item">
+                <img src="assets/Dubai, UAE (1).png" alt="location-img">
+                <div class="information">
+                    <div class="name-rating">
+                        <div class="name">Dubai</div>
+                        <div class="rating"><svg width="13" height="12" viewBox="0 0 13 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5.54968 0.518062C5.77468 -0.172688 6.75193 -0.172688 6.97618 0.518062L7.94068 3.48581C8.04125 3.79426 8.32875 4.00307 8.65318 4.00331H11.7747C12.5014 4.00331 12.8029 4.93331 12.2157 5.36081L9.69043 7.19606C9.42737 7.3869 9.31715 7.72543 9.41743 8.03456L10.3819 11.0023C10.6069 11.6931 9.81568 12.2683 9.22693 11.8408L6.70168 10.0056C6.43874 9.81442 6.08261 9.81442 5.81968 10.0056L3.29443 11.8408C2.70643 12.2683 1.91593 11.6931 2.14018 11.0023L3.10393 8.03456C3.2042 7.72543 3.09398 7.3869 2.83093 7.19606L0.310176 5.36081C-0.277074 4.93331 0.0251759 4.00331 0.751176 4.00331H3.87268C4.19711 4.00307 4.4846 3.79426 4.58518 3.48581L5.54968 0.518062Z" fill="#FFB800"/>
+                            </svg> 4.8
+                        </div>
+                    </div>
+                    <div class="location">
+                        <span class="location-svg">
+                            <svg width="12" height="14" viewBox="0 0 12 14" fill="none" xmlns="http://www.w3.org/2000/svg" class="background-svg">
+                            <path d="M10.875 5.8125C10.875 9.75 5.8125 13.125 5.8125 13.125C5.8125 13.125 0.75 9.75 0.75 5.8125C0.75 3.01843 3.01843 0.75 5.8125 0.75C8.60657 0.75 10.875 3.01843 10.875 5.8125Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#64748B"/>
+                        </svg> 
+                        <svg width="5" height="5" viewBox="0 0 5 5" fill="none" xmlns="http://www.w3.org/2000/svg" class="location-svg-part2">
+                        <path d="M0.75 2.4375C0.75 3.36886 1.50614 4.125 2.4375 4.125C3.36886 4.125 4.125 3.36886 4.125 2.4375C4.125 1.50614 3.36886 0.75 2.4375 0.75C1.50614 0.75 0.75 1.50614 0.75 2.4375Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#64748B"/>
+                        </svg>
+                        </span>
+                        <span>DubaiUAE</span>
+                    </div>
+                    <div class="price-details">
+                        <div class="price">
+                            <span class="price-label">From</span>
+                            <span class="actual-price"> ₹84,999</span>
+                        </div>
+                        <div class="book-btn">Book Now</div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-item">
+                <img src="assets/Thailand, Southeast Asia.png" alt="location-img">
+                <div class="information">
+                    <div class="name-rating">
+                        <div class="name">Thailand</div>
+                        <div class="rating"><svg width="13" height="12" viewBox="0 0 13 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5.54968 0.518062C5.77468 -0.172688 6.75193 -0.172688 6.97618 0.518062L7.94068 3.48581C8.04125 3.79426 8.32875 4.00307 8.65318 4.00331H11.7747C12.5014 4.00331 12.8029 4.93331 12.2157 5.36081L9.69043 7.19606C9.42737 7.3869 9.31715 7.72543 9.41743 8.03456L10.3819 11.0023C10.6069 11.6931 9.81568 12.2683 9.22693 11.8408L6.70168 10.0056C6.43874 9.81442 6.08261 9.81442 5.81968 10.0056L3.29443 11.8408C2.70643 12.2683 1.91593 11.6931 2.14018 11.0023L3.10393 8.03456C3.2042 7.72543 3.09398 7.3869 2.83093 7.19606L0.310176 5.36081C-0.277074 4.93331 0.0251759 4.00331 0.751176 4.00331H3.87268C4.19711 4.00307 4.4846 3.79426 4.58518 3.48581L5.54968 0.518062Z" fill="#FFB800"/>
+                            </svg> 4.7
+                        </div>
+                    </div>
+                    <div class="location">
+                        <span class="location-svg">
+                            <svg width="12" height="14" viewBox="0 0 12 14" fill="none" xmlns="http://www.w3.org/2000/svg" class="background-svg">
+                            <path d="M10.875 5.8125C10.875 9.75 5.8125 13.125 5.8125 13.125C5.8125 13.125 0.75 9.75 0.75 5.8125C0.75 3.01843 3.01843 0.75 5.8125 0.75C8.60657 0.75 10.875 3.01843 10.875 5.8125Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#64748B"/>
+                        </svg> 
+                        <svg width="5" height="5" viewBox="0 0 5 5" fill="none" xmlns="http://www.w3.org/2000/svg" class="location-svg-part2">
+                        <path d="M0.75 2.4375C0.75 3.36886 1.50614 4.125 2.4375 4.125C3.36886 4.125 4.125 3.36886 4.125 2.4375C4.125 1.50614 3.36886 0.75 2.4375 0.75C1.50614 0.75 0.75 1.50614 0.75 2.4375Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#64748B"/>
+                        </svg>
+                        </span>
+                        <span>Southeast Asia</span>
+                    </div>
+                    <div class="price-details">
+                        <div class="price">
+                            <span class="price-label">From</span>
+                            <span class="actual-price"> ₹69,999</span>
+                        </div>
+                        <div class="book-btn">Book Now</div>
+                    </div>
+                </div>
+            </div>
+            <div class="card-item">
+                <img src="assets/Japan, Asia.png" alt="location-img">
+                <div class="information">
+                    <div class="name-rating">
+                        <div class="name">Japan</div>
+                        <div class="rating"><svg width="13" height="12" viewBox="0 0 13 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5.54968 0.518062C5.77468 -0.172688 6.75193 -0.172688 6.97618 0.518062L7.94068 3.48581C8.04125 3.79426 8.32875 4.00307 8.65318 4.00331H11.7747C12.5014 4.00331 12.8029 4.93331 12.2157 5.36081L9.69043 7.19606C9.42737 7.3869 9.31715 7.72543 9.41743 8.03456L10.3819 11.0023C10.6069 11.6931 9.81568 12.2683 9.22693 11.8408L6.70168 10.0056C6.43874 9.81442 6.08261 9.81442 5.81968 10.0056L3.29443 11.8408C2.70643 12.2683 1.91593 11.6931 2.14018 11.0023L3.10393 8.03456C3.2042 7.72543 3.09398 7.3869 2.83093 7.19606L0.310176 5.36081C-0.277074 4.93331 0.0251759 4.00331 0.751176 4.00331H3.87268C4.19711 4.00307 4.4846 3.79426 4.58518 3.48581L5.54968 0.518062Z" fill="#FFB800"/>
+                            </svg> 4.9
+                        </div>
+                    </div>
+                    <div class="location">
+                        <span class="location-svg">
+                            <svg width="12" height="14" viewBox="0 0 12 14" fill="none" xmlns="http://www.w3.org/2000/svg" class="background-svg">
+                            <path d="M10.875 5.8125C10.875 9.75 5.8125 13.125 5.8125 13.125C5.8125 13.125 0.75 9.75 0.75 5.8125C0.75 3.01843 3.01843 0.75 5.8125 0.75C8.60657 0.75 10.875 3.01843 10.875 5.8125Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#64748B"/>
+                        </svg> 
+                        <svg width="5" height="5" viewBox="0 0 5 5" fill="none" xmlns="http://www.w3.org/2000/svg" class="location-svg-part2">
+                        <path d="M0.75 2.4375C0.75 3.36886 1.50614 4.125 2.4375 4.125C3.36886 4.125 4.125 3.36886 4.125 2.4375C4.125 1.50614 3.36886 0.75 2.4375 0.75C1.50614 0.75 0.75 1.50614 0.75 2.4375Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#64748B"/>
+                        </svg>
+                        </span>
+                        <span>Asia</span>
+                    </div>
+                    <div class="price-details">
+                        <div class="price">
+                            <span class="price-label">From</span>
+                            <span class="actual-price"> ₹1,59,999</span>
+                        </div>
+                        <div class="book-btn">Book Now</div>
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="img-mountains">
-            <img src="./assets/SVG - Subtle Light Blue Mountains at Bottom-Left.png" alt="">
-        </div>
+    </div>
+    <div class="img-mountains">
+        <img src="./assets/SVG - Subtle Light Blue Mountains at Bottom-Left.png" alt="">
     </div>
 </body>
 </html>
